@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Marc Alleyne</title>
+  <meta name="description" content="Selected work by Marc Alleyne: websites, databases and software for business, school and a student club.">
+  <meta name="author" content="Marc Alleyne">
+  <link rel="canonical" href="https://marc-alleyne-cptr331.netlify.app/projects.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects | Marc Alleyne">
+  <meta property="og:description" content="Selected work by Marc Alleyne: websites, databases and software for business, school and a student club.">
+  <meta property="og:url" content="https://marc-alleyne-cptr331.netlify.app/projects.html">
+  <meta property="og:image" content="https://marc-alleyne-cptr331.netlify.app/img/hero.svg">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/base.css?v=1.0.0">
+  <link rel="stylesheet" href="css/layout.css?v=1.0.0">
+  <link rel="stylesheet" href="css/components.css?v=1.0.0">
+</head>
+<body>
+  <!-- SKIP LINK: lets keyboard users jump past the menu -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- HEADER: logo and the main navigation menu -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+          <img src="img/logo.svg" alt="Marc Alleyne logo" width="36" height="36">
+          <span>Marc Alleyne</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle the menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link active" href="projects.html" aria-current="page">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- PAGE TITLE -->
+    <section class="page-title">
+      <div class="container">
+        <h1>Projects</h1>
+        <p class="lead">Choose a type to filter the list, then open a project for more detail.</p>
+      </div>
+    </section>
+
+    <!-- FILTER BUTTONS: the interactive feature, handled by projects.js -->
+    <section class="section pt-0" aria-labelledby="listTitle">
+      <div class="container">
+        <h2 id="listTitle" class="visually-hidden">Project list</h2>
+        <div class="filter-bar d-flex flex-wrap gap-2 mb-3" role="group" aria-label="Filter projects by type">
+          <button type="button" class="btn btn-outline-dark is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="btn btn-outline-dark" data-filter="business" aria-pressed="false">Business</button>
+          <button type="button" class="btn btn-outline-dark" data-filter="school" aria-pressed="false">School</button>
+          <button type="button" class="btn btn-outline-dark" data-filter="club" aria-pressed="false">Club</button>
+        </div>
+        <p id="filterStatus" class="text-muted" role="status" aria-live="polite"></p>
+
+        <!-- PROJECT CARDS: each card carries its type and detail text in data attributes -->
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3" data-type="business" data-detail="A single landing page for Aurum Technology Limited, which offers AI automation, AI chat assistants and AI governance and compliance to businesses in the Caribbean. It is written in semantic HTML5.">
+            <article class="card card-project">
+              <img src="img/project-1.svg" alt="Sketch of a website layout in gold and black" width="800" height="500" class="card-img-top" loading="lazy">
+              <div class="card-body d-flex flex-column">
+                <h3 class="h6">Aurum website</h3>
+                <p>Landing page for an AI services company.</p>
+                <button type="button" class="btn btn-dark btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#projectModal">View details</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-3" data-type="club" data-detail="A website and planned learning platform for the VIRTUA Computer Science Club at the University of the Southern Caribbean. Lorem ipsum dolor sit amet, consectetur adipiscing elit.">
+            <article class="card card-project">
+              <img src="img/project-2.svg" alt="Concentric black and gold circles" width="800" height="500" class="card-img-top" loading="lazy">
+              <div class="card-body d-flex flex-column">
+                <h3 class="h6">VIRTUA club site</h3>
+                <p>Home for the Computer Science Club.</p>
+                <button type="button" class="btn btn-dark btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#projectModal">View details</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-3" data-type="school" data-detail="A course project for database design. The same alumni platform was built in a relational database with SQL and in a document database with MongoDB, and the two designs were compared.">
+            <article class="card card-project">
+              <img src="img/project-3.svg" alt="Layered gold waves" width="800" height="500" class="card-img-top" loading="lazy">
+              <div class="card-body d-flex flex-column">
+                <h3 class="h6">Alumni database</h3>
+                <p>SQL and NoSQL design for an alumni platform.</p>
+                <button type="button" class="btn btn-dark btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#projectModal">View details</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-3" data-type="business" data-detail="Aurum Life is a software product from Aurum Technology Limited that helps a person plan and review their life in one place. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.">
+            <article class="card card-project">
+              <img src="img/project-4.svg" alt="Gold bar chart on a black background" width="800" height="500" class="card-img-top" loading="lazy">
+              <div class="card-body d-flex flex-column">
+                <h3 class="h6">Aurum Life</h3>
+                <p>A desktop-first AI life operating system.</p>
+                <button type="button" class="btn btn-dark btn-sm mt-auto" data-bs-toggle="modal" data-bs-target="#projectModal">View details</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODAL: filled from the chosen card by projects.js -->
+    <div class="modal fade" id="projectModal" role="dialog" tabindex="-1" aria-labelledby="projectModalTitle" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title h5" id="projectModalTitle">Project</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <img src="img/project-1.svg" alt="" width="800" height="500" class="img-fluid rounded mb-3">
+            <p></p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER: copyright and links to every page -->
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+      <p class="mb-0">&copy; 2026 Marc Alleyne. Demo text is used for some paragraphs.</p>
+      <nav aria-label="Footer navigation">
+        <ul class="list-inline mb-0">
+          <li class="list-inline-item"><a href="index.html">Home</a></li>
+          <li class="list-inline-item"><a href="about.html">About</a></li>
+          <li class="list-inline-item"><a href="projects.html">Projects</a></li>
+          <li class="list-inline-item"><a href="services.html">Services</a></li>
+          <li class="list-inline-item"><a href="gallery.html">Gallery</a></li>
+          <li class="list-inline-item"><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <noscript>Sorry, your browser does not support JavaScript!</noscript>
+
+  <!-- SCRIPTS: Bootstrap and our own files, all deferred so they do not block the page -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="js/main.js?v=1.0.0" defer></script>
+  <script src="js/projects.js?v=1.0.0" defer></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+/* layout.css: header, hero, sections, footer and responsive rules */
+.site-header { background: #ffffff; border-bottom: 3px solid var(--gold); position: sticky; top: 0; z-index: 1000; }
+.navbar .nav-link { color: var(--ink); font-weight: 600; }
+.navbar .nav-link:hover { color: var(--gold-text); }
+.navbar .nav-link.active { color: var(--gold-text); text-decoration: underline; text-underline-offset: 6px; }
+
+.hero { background: var(--ink); color: #ffffff; padding: 4.5rem 0; }
+.hero h1 { font-size: clamp(2.4rem, 6vw, 3.8rem); }
+.hero .lead { max-width: 36rem; }
+.eyebrow { color: var(--gold-light); text-transform: uppercase; letter-spacing: .12em; font-size: .85rem; font-weight: 600; margin-bottom: .5rem; }
+
+.section { padding: 3.5rem 0; }
+.section-alt { background: #f1ebdc; }
+.page-title { padding: 3rem 0 1.5rem; }
+
+.site-footer { background: var(--ink); color: #dddddd; padding: 1.5rem 0; margin-top: 3rem; }
+.site-footer a { color: #ffffff; }
+
+@media (max-width: 767.98px) {
+  .hero { padding: 3rem 0; }
+  .section { padding: 2.25rem 0; }
+}

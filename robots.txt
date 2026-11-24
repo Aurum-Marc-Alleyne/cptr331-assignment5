@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://marc-alleyne-cptr331.netlify.app/sitemap.xml
